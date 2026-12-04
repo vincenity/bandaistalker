@@ -7,7 +7,7 @@
   "https://en.onepiece-cardgame.com/events/": {
    "depth": 0,
    "found": "2026-11-11T22:31:04+00:00",
-   "last_change": "2026-12-01T03:22:04+00:00",
+   "last_change": "2026-12-04T18:28:23+00:00",
    "name": "Events page",
    "seed": true
   },
@@ -30,6 +30,11 @@
    "depth": 1,
    "found": "2026-11-13T12:33:17+00:00",
    "name": "ONE PIECE CARD GAME NIKE Collaboration Tournament"
+  },
+  "https://en.onepiece-cardgame.com/events/02_597.html": {
+   "depth": 1,
+   "found": "2026-12-04T18:27:08+00:00",
+   "name": "Store Tournament 2027 Vol. 1"
   },
   "https://en.onepiece-cardgame.com/events/2026/bcgfest26-27/dallas/": {
    "depth": 2,

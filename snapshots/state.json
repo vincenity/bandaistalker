@@ -7,7 +7,7 @@
   "https://en.onepiece-cardgame.com/events/": {
    "depth": 0,
    "found": "2026-11-11T22:31:04+00:00",
-   "last_change": "2026-12-04T18:28:23+00:00",
+   "last_change": "2026-12-06T21:25:11+00:00",
    "name": "Events page",
    "seed": true
   },
@@ -126,6 +126,8 @@
   "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-06T21:25:12+00:00",
+   "missing_since": "2026-12-06T21:25:12+00:00",
    "name": "Heroines Battle Vol.2"
   },
   "https://en.onepiece-cardgame.com/events/official-shop-europe-de.html": {

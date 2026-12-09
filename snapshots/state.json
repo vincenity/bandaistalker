@@ -1,7 +1,7 @@
 {
  "created": "2026-11-11T22:22:41+00:00",
- "keepalive_last_try": "2026-12-08T12:34:25+00:00",
- "keepalive_ok": "2026-12-08T12:34:25+00:00",
+ "keepalive_last_try": "2026-12-09T23:08:09+00:00",
+ "keepalive_ok": "2026-12-09T23:08:09+00:00",
  "last_heartbeat": "2026-12-03T18:46:54+00:00",
  "watch": {
   "https://en.onepiece-cardgame.com/events/": {
@@ -124,13 +124,6 @@
    "depth": 2,
    "found": "2026-11-11T22:31:35+00:00",
    "name": "Gen Con Details"
-  },
-  "https://en.onepiece-cardgame.com/events/heroines-battle-vol2.html": {
-   "depth": 1,
-   "found": "2026-11-11T22:31:05+00:00",
-   "last_change": "2026-12-06T21:25:12+00:00",
-   "missing_since": "2026-12-06T21:25:12+00:00",
-   "name": "Heroines Battle Vol.2"
   },
   "https://en.onepiece-cardgame.com/events/official-shop-europe-de.html": {
    "depth": 2,

@@ -7,7 +7,7 @@
   "https://en.onepiece-cardgame.com/events/": {
    "depth": 0,
    "found": "2026-11-11T22:31:04+00:00",
-   "last_change": "2026-12-08T12:34:24+00:00",
+   "last_change": "2026-12-11T21:11:44+00:00",
    "name": "Events page",
    "seed": true
   },
@@ -20,13 +20,6 @@
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
    "name": "Store Treasure Cup 2026 December"
-  },
-  "https://en.onepiece-cardgame.com/events/02_560.html": {
-   "depth": 1,
-   "found": "2026-11-30T02:57:56+00:00",
-   "last_change": "2026-12-08T12:34:25+00:00",
-   "missing_since": "2026-12-08T12:34:25+00:00",
-   "name": "Manga Barcelona 32 [2026]"
   },
   "https://en.onepiece-cardgame.com/events/02_573.html": {
    "depth": 1,
@@ -147,6 +140,11 @@
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
    "name": "OFFICIAL SHOP"
+  },
+  "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html": {
+   "depth": 1,
+   "found": "2026-12-11T21:10:38+00:00",
+   "name": "Pirates Party 2027 Vol. 1"
   },
   "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {
    "depth": 1,

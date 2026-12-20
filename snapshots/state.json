@@ -1,7 +1,7 @@
 {
  "created": "2026-11-11T22:22:41+00:00",
- "keepalive_last_try": "2026-12-19T20:25:03+00:00",
- "keepalive_ok": "2026-12-19T20:25:03+00:00",
+ "keepalive_last_try": "2026-12-20T20:54:11+00:00",
+ "keepalive_ok": "2026-12-20T20:54:11+00:00",
  "last_heartbeat": "2026-12-18T07:19:01+00:00",
  "watch": {
   "https://en.onepiece-cardgame.com/events/": {
@@ -179,13 +179,6 @@
    "depth": 1,
    "found": "2026-12-18T13:58:13+00:00",
    "name": "EB-06 Release Event"
-  },
-  "https://en.onepiece-cardgame.com/events/store-tournament-op18.html": {
-   "depth": 1,
-   "found": "2026-11-11T22:31:05+00:00",
-   "last_change": "2026-12-17T19:04:16+00:00",
-   "missing_since": "2026-12-17T19:04:16+00:00",
-   "name": "4th Anniversary Event (OP-18 Release Event)"
   },
   "https://en.onepiece-cardgame.com/events/store-tournament-st37-38.html": {
    "depth": 1,

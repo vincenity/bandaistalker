@@ -1,7 +1,7 @@
 {
  "created": "2026-11-11T22:22:41+00:00",
- "keepalive_last_try": "2026-12-22T21:56:10+00:00",
- "keepalive_ok": "2026-12-22T21:56:10+00:00",
+ "keepalive_last_try": "2026-12-24T01:00:40+00:00",
+ "keepalive_ok": "2026-12-24T01:00:40+00:00",
  "last_heartbeat": "2026-12-18T07:19:01+00:00",
  "watch": {
   "https://en.onepiece-cardgame.com/events/": {
@@ -144,6 +144,7 @@
   "https://en.onepiece-cardgame.com/events/pirates-party-vol1-2027.html": {
    "depth": 1,
    "found": "2026-12-11T21:10:38+00:00",
+   "last_change": "2026-12-24T01:00:40+00:00",
    "name": "Pirates Party 2027 Vol. 1"
   },
   "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {

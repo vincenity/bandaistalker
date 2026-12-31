@@ -7,13 +7,15 @@
   "https://en.onepiece-cardgame.com/events/": {
    "depth": 0,
    "found": "2026-11-11T22:31:04+00:00",
-   "last_change": "2026-12-21T04:37:57+00:00",
+   "last_change": "2026-12-31T10:59:43+00:00",
    "name": "Events page",
    "seed": true
   },
   "https://en.onepiece-cardgame.com/events/02_452.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:43+00:00",
+   "missing_since": "2026-12-31T10:59:45+00:00",
    "name": "Store Tournament 2026 Vol. 4"
   },
   "https://en.onepiece-cardgame.com/events/02_573.html": {
@@ -104,6 +106,7 @@
   "https://en.onepiece-cardgame.com/events/extra-grand-battle-l-2026.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:44+00:00",
    "name": "Extra Grand Battle 2026"
   },
   "https://en.onepiece-cardgame.com/events/flameflame_Coliseum.html": {
@@ -150,7 +153,8 @@
   "https://en.onepiece-cardgame.com/events/pirates-party-vol4-2026.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
-   "last_change": "2026-12-09T08:00:07+00:00",
+   "last_change": "2026-12-31T10:59:44+00:00",
+   "missing_since": "2026-12-31T10:59:45+00:00",
    "name": "Pirates Party 2026 Vol. 4"
   },
   "https://en.onepiece-cardgame.com/events/regional-season1-26-27.html": {
@@ -161,12 +165,14 @@
   "https://en.onepiece-cardgame.com/events/regional-season2-26-27.html": {
    "depth": 0,
    "found": "2026-11-11T22:31:04+00:00",
+   "last_change": "2026-12-31T10:59:43+00:00",
    "name": "Regionals Season 2 (26-27)",
    "seed": true
   },
   "https://en.onepiece-cardgame.com/events/regional-season2-side.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:44+00:00",
    "name": "Championship 26-27 Regionals Season 2 Side Event Prize Wall"
   },
   "https://en.onepiece-cardgame.com/events/store-tournament-eb06.html": {
@@ -182,16 +188,20 @@
   "https://en.onepiece-cardgame.com/events/storecs_october.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:45+00:00",
+   "missing_since": "2026-12-31T10:59:45+00:00",
    "name": "CS26-27 Store Championship October (Season 2)"
   },
   "https://en.onepiece-cardgame.com/events/treasure-cup-august-2026.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:45+00:00",
    "name": "Treasure Cup August 2026"
   },
   "https://en.onepiece-cardgame.com/events/treasure-cup-dec-2026.html": {
    "depth": 1,
    "found": "2026-11-11T22:31:05+00:00",
+   "last_change": "2026-12-31T10:59:45+00:00",
    "name": "Treasure Cup December 2026"
   }
  }
